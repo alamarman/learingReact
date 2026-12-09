@@ -1,0 +1,10 @@
+
+@import "tailwindcss";
+
+#right::-webkit-scrollbar{
+    display: none;
+}
+
+
+
+/* Hide standard App.css stuff since we'll delete/empty it */
